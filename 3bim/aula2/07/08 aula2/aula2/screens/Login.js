@@ -6,7 +6,7 @@ export default function Login({ navigation }) {
 
             <Image
                 source={{
-                    uri: 'https://reactnative.dev/docs/assets/p_cat1.png'
+                    uri: 'https://reactnative.dev/docs/assets/p_cat2.png'
                 }}
                 style={styles.image}
             />
@@ -24,7 +24,7 @@ export default function Login({ navigation }) {
             </Text>
 
             <TextInput
-                placeholder="fulano@hotmail.com"
+                placeholder="fulano@gmail.com"
                 style={styles.input}
             />
 
